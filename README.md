@@ -207,3 +207,8 @@ This project demonstrates practical experience with:
 **Abanyamuryango – Cooperative Members Directory**
 
 Built with React and TanStack Query.
+
+
+## Team Members
+
+- **Ritha IRAGENA**
