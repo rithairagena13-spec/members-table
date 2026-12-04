@@ -14,26 +14,26 @@ export default function App() {
   const { tableParams, updateParams } = useTableParams()
 
   return (
-    <div className="min-h-screen bg-slate-50">
+    <div className="min-h-screen w-full overflow-x-hidden bg-slate-50">
       <header className="sticky top-0 z-20 border-b border-white/10 bg-[#143D23] text-white shadow-lg">
-        <div className="mx-auto flex h-18 max-w-[1500px] items-center justify-between px-5 sm:px-8">
-          <div className="flex items-center gap-3">
-            <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-white/10">
-              <Users size={23} />
+        <div className="mx-auto flex min-h-16 max-w-[1500px] items-center justify-between gap-3 px-3 sm:min-h-18 sm:px-6 lg:px-8">
+          <div className="flex min-w-0 items-center gap-2 sm:gap-3">
+            <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-white/10 sm:h-10 sm:w-10">
+              <Users size={21} />
             </div>
 
-            <div>
-              <h1 className="text-lg font-bold tracking-wide">
+            <div className="min-w-0">
+              <h1 className="truncate text-base font-bold tracking-wide sm:text-lg">
                 Abanyamuryango
               </h1>
-              <p className="text-[10px] uppercase tracking-[2px] text-emerald-200">
+              <p className="text-[9px] uppercase tracking-[1.5px] text-emerald-200 sm:text-[10px] sm:tracking-[2px]">
                 Cooperative Management
               </p>
             </div>
           </div>
 
-          <div className="flex items-center gap-3 sm:gap-6">
-            <span className="hidden items-center gap-2 rounded-full border border-white/15 bg-white/10 px-3 py-1.5 text-xs text-emerald-100 sm:flex">
+          <div className="flex shrink-0 items-center gap-2 sm:gap-5">
+            <span className="hidden items-center gap-2 rounded-full border border-white/15 bg-white/10 px-3 py-1.5 text-xs text-emerald-100 md:flex">
               <span className="h-2 w-2 rounded-full bg-emerald-400" />
               System Online
             </span>
@@ -43,17 +43,17 @@ export default function App() {
               aria-label="Notifications"
               className="rounded-lg p-2 transition hover:bg-white/10"
             >
-              <Bell size={20} />
+              <Bell size={19} />
             </button>
 
-            <div className="flex h-9 w-9 items-center justify-center rounded-full bg-[#B7791F] text-sm font-bold">
+            <div className="flex h-8 w-8 items-center justify-center rounded-full bg-[#B7791F] text-xs font-bold sm:h-9 sm:w-9 sm:text-sm">
               AM
             </div>
           </div>
         </div>
       </header>
 
-      <div className="mx-auto flex max-w-[1500px]">
+      <div className="mx-auto flex w-full max-w-[1500px]">
         <aside className="hidden min-h-[calc(100vh-72px)] w-60 shrink-0 border-r border-slate-200 bg-white p-5 lg:block">
           <p className="mb-4 px-3 text-[10px] font-bold uppercase tracking-[2px] text-slate-400">
             Main Menu
@@ -91,9 +91,9 @@ export default function App() {
           </div>
         </aside>
 
-        <main className="min-w-0 flex-1 px-4 py-7 sm:px-7 lg:px-9 lg:py-10">
-          <div className="mb-8 flex flex-col justify-between gap-5 sm:flex-row sm:items-end">
-            <div>
+        <main className="min-w-0 w-full flex-1 px-3 py-6 sm:px-6 sm:py-8 lg:px-9 lg:py-10">
+          <div className="mb-6 flex min-w-0 flex-col gap-4 sm:mb-8 sm:flex-row sm:items-end sm:justify-between">
+            <div className="min-w-0">
               <div className="mb-3 flex items-center gap-2 text-xs text-slate-400">
                 <span>Dashboard</span>
                 <ChevronRight size={13} />
@@ -112,8 +112,8 @@ export default function App() {
               </p>
             </div>
 
-            <div className="flex w-fit items-center gap-2 rounded-xl border border-emerald-100 bg-white px-4 py-3 shadow-sm">
-              <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-emerald-50 text-emerald-700">
+            <div className="flex w-fit max-w-full items-center gap-2 rounded-xl border border-emerald-100 bg-white px-3 py-2.5 shadow-sm sm:px-4 sm:py-3">
+              <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-emerald-50 text-emerald-700">
                 <Search size={17} />
               </div>
 
@@ -128,14 +128,14 @@ export default function App() {
             </div>
           </div>
 
-          <section className="mb-6 grid grid-cols-1 gap-4 sm:grid-cols-2">
-            <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
-              <div className="flex items-center justify-between">
-                <div>
+          <section className="mb-6 grid min-w-0 grid-cols-1 gap-3 sm:grid-cols-2 sm:gap-4">
+            <div className="min-w-0 rounded-2xl border border-slate-200 bg-white p-4 shadow-sm sm:p-5">
+              <div className="flex items-center justify-between gap-3">
+                <div className="min-w-0">
                   <p className="text-sm text-slate-500">
                     Directory
                   </p>
-                  <p className="mt-1 text-xl font-bold text-slate-900">
+                  <p className="mt-1 text-lg font-bold text-slate-900 sm:text-xl">
                     All Members
                   </p>
                   <p className="mt-1 text-xs text-slate-400">
@@ -143,19 +143,19 @@ export default function App() {
                   </p>
                 </div>
 
-                <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-emerald-50 text-emerald-700">
-                  <Users size={24} />
+                <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-emerald-50 text-emerald-700 sm:h-12 sm:w-12">
+                  <Users size={23} />
                 </div>
               </div>
             </div>
 
-            <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
-              <div className="flex items-center justify-between">
-                <div>
+            <div className="min-w-0 rounded-2xl border border-slate-200 bg-white p-4 shadow-sm sm:p-5">
+              <div className="flex items-center justify-between gap-3">
+                <div className="min-w-0">
                   <p className="text-sm text-slate-500">
                     Data management
                   </p>
-                  <p className="mt-1 text-xl font-bold text-slate-900">
+                  <p className="mt-1 text-lg font-bold text-slate-900 sm:text-xl">
                     Real-time fetching
                   </p>
                   <p className="mt-1 text-xs text-slate-400">
@@ -163,19 +163,21 @@ export default function App() {
                   </p>
                 </div>
 
-                <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-amber-50 text-[#B7791F]">
-                  <LayoutDashboard size={24} />
+                <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-amber-50 text-[#B7791F] sm:h-12 sm:w-12">
+                  <LayoutDashboard size={23} />
                 </div>
               </div>
             </div>
           </section>
 
-          <UsersTable
-            tableParams={tableParams}
-            updateParams={updateParams}
-          />
+          <div className="min-w-0 w-full">
+            <UsersTable
+              tableParams={tableParams}
+              updateParams={updateParams}
+            />
+          </div>
 
-          <footer className="mt-8 flex flex-col justify-between gap-2 border-t border-slate-200 py-5 text-xs text-slate-400 sm:flex-row">
+          <footer className="mt-8 flex min-w-0 flex-col justify-between gap-2 border-t border-slate-200 py-5 text-xs text-slate-400 sm:flex-row">
             <p>© 2026 Abanyamuryango Cooperative Management.</p>
             <p>Built with React & TanStack Query</p>
           </footer>
