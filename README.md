@@ -36,7 +36,7 @@ Abanyamuryango is a cooperative member management interface designed around a cl
 
 The application retrieves member information from the DummyJSON Users API.
 
-Base URL: `https://dummyjson.com`
+**Base URL:** https://dummyjson.com
 
 | Operation | Endpoint |
 |---|---|
@@ -161,23 +161,21 @@ src/
 
 ## Screenshots
 
-Add screenshots of the application here after completing the final tests.
-
 ### Desktop View
 
-<!-- Add desktop screenshot here -->
+![Desktop View](./screenshots/desktop.png)
 
 ### Mobile View
 
-<!-- Add mobile screenshot here -->
+![Mobile View](./screenshots/mobole.png)
 
 ### Empty State
 
-<!-- Add empty-state screenshot here -->
+![Empty State](./screenshots/empty-state.png)
 
 ### Error State
 
-<!-- Add error-state screenshot here -->
+![Error State](./screenshots/error-state.png)
 
 ## Team Members
 
